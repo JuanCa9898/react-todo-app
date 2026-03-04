@@ -1,5 +1,9 @@
-#Reac Todo App
+#React Todo App
 A full-featured Todo application built with React.
+
+## Live Demo
+
+https://react-todo-app-hazel-seven.vercel.app
 
 ## Features
 
